@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Atlas — a roguelike deckbuilder</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="backdrop" aria-hidden="true"></div>
+  <div id="embers" aria-hidden="true"></div>
+
+  <header id="topbar">
+    <div id="brand"><span id="brand-mark">◆</span> EMBERFALL ATLAS</div>
+    <div id="run-stats">
+      <span class="stat" id="stat-hp" title="Health">♥ <b>72/72</b></span>
+      <span class="stat" id="stat-gold" title="Gold">◉ <b>50</b></span>
+      <span class="stat" id="stat-floor" title="Floor">⌖ <b>—</b></span>
+      <span class="stat" id="stat-seed" title="Run seed">✦ <b>—</b></span>
+    </div>
+    <div id="relic-tray" title="Relics"></div>
+    <button id="deck-button" class="top-button" title="View your deck (D)">▦ Deck <b id="deck-count">10</b></button>
+    <button id="sound-button" class="top-button" title="Toggle sound">♪</button>
+  </header>
+
+  <main id="screen"></main>
+
+  <div id="modal-root"></div>
+  <div id="floater-root" aria-hidden="true"></div>
+  <div id="toast" role="status"></div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
